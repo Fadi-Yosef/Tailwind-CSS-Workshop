@@ -1,0 +1,15 @@
+# IDE Files
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Editor Files
+.vscode/
+*.swp
+*.swo
+*~
